@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software when reporting results."
+title: "FDM Fit Lab"
+authors:
+  - name: OmniTechs
+repository-code: "https://github.com/omnitechs/fdm-fit-lab"
+license: MIT
+type: software

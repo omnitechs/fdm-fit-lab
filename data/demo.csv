@@ -1,0 +1,5 @@
+row_id,test,material,orientation,nominal_mm,clearance_mm,angle_deg,measured_mm,fit_class,grade,cycles,result,excluded,synthetic
+1,H1,PLA,vertical,5,,,4.8,,,,,,yes
+2,H1,PLA,vertical,5,,,4.9,,,,,,yes
+3,C1,PLA,,,0.2,,,slide,,,,,yes
+4,C1,PLA,,,0.2,,,push,,,,,yes

@@ -1,0 +1,22 @@
+name: Check
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y openscad
+          for f in coupons/*.scad; do
+            [ "$f" = coupons/lib.scad ] && continue
+            openscad -o /tmp/coupon.stl "$f"
+          done
+          node --test
+
