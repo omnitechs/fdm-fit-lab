@@ -1,5 +1,7 @@
 # FDM Fit Lab
 
+[English](README.md) · [Nederlands](README.nl.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Measure how holes, clearances and snap fits change on your printer with six OpenSCAD coupons and a CSV analyser.
 
 ![Model preview: H1   /   HOLE GAUGES, O1   /   OVERHANGS](preview.png)
@@ -54,4 +56,3 @@ node --test
 Built by [OmniTechs](https://omnitechs.nl/) in the Netherlands. [Read the workshop guide on 3D printing tolerances and clearance](https://omnitechs.nl/en/knowledge-base/3d-printing-tolerances-and-clearance).
 
 [Download a release](https://github.com/omnitechs/fdm-fit-lab/releases) · [Contribute](CONTRIBUTING.md) · [Cite this software](CITATION.cff) · [MIT license](LICENSE)
-
